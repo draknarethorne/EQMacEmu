@@ -59,3 +59,7 @@ bin/
 /utils/TaskMaster/.vs/
 /utils/TaskMaster/Debug/
 submodules/libuv/RelWithDebInfo/uv.exp
+
+# Local generated config for Thorne-EQ bring-up
+eqemu_config.json
+login.json
